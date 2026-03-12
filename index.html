@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SV_480000 — MVP сайта</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>SV_480000</h1>
+        <p class="subtitle">Базовая версия сайта для дальнейшей разработки</p>
+      </div>
+    </header>
+
+    <main class="container layout">
+      <section class="card">
+        <h2>Что уже сделано</h2>
+        <ul id="todo-list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Добавить следующий шаг</h2>
+        <form id="todo-form">
+          <label for="todo-input">Новая задача</label>
+          <input id="todo-input" name="todo" type="text" placeholder="Например: Подключить API" required />
+          <button type="submit">Добавить</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
